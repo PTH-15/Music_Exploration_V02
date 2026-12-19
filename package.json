@@ -1,0 +1,5 @@
+{
+  "name": "music-exploration",
+  "private": true,
+  "workspaces": ["apps/*"]
+}
